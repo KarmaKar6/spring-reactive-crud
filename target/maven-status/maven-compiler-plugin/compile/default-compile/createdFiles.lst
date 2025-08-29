@@ -1,0 +1,12 @@
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\service\UserService.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\TiketCrudApplication.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\util\ApiPaths.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\config\RedisConfig.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\model\User$UserBuilder.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\repository\UserRepository.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\dto\Mappers.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\model\User.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\config\MongoConfig.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\dto\UserDto.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\config\MetricsConfig.class
+main\java\com\tiket\tix\hotel\integrator\framework\rest\web\controller\UserController.class
