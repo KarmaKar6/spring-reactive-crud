@@ -1,6 +1,7 @@
-package main.java.com.tiket.tix.hotel.integrator.framework.rest.web.dto;
+package com.tiket.tix.hotel.integrator.framework.rest.web.dto;
 
-import main.java.com.tiket.tix.hotel.integrator.framework.rest.web.model.User;
+
+import com.tiket.tix.hotel.integrator.framework.rest.web.model.User;
 
 public final class Mappers {
     private Mappers() {}

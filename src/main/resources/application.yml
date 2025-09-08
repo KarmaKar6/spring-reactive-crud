@@ -13,7 +13,14 @@ management:
   endpoints:
     web:
       exposure:
-        include: health, info, metrics, prometheus
+        include: health,info,metrics,prometheus
+
   metrics:
     enable:
       all: true
+    export:
+      statsd:
+        enabled: true
+        host: host.docker.internal   # ✅ required since Graphite runs in Docker
+        port: 8125
+        flavor: etsy                 # ✅ correct flavor for Graphite StatsD

@@ -1,4 +1,4 @@
-package main.java.com.tiket.tix.hotel.integrator.framework.rest.web.model;
+package com.tiket.tix.hotel.integrator.framework.rest.web.model;
 
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;

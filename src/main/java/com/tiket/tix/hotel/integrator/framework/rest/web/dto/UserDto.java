@@ -1,4 +1,4 @@
-package main.java.com.tiket.tix.hotel.integrator.framework.rest.web.dto;
+package com.tiket.tix.hotel.integrator.framework.rest.web.dto;
 
 import lombok.Data;
 

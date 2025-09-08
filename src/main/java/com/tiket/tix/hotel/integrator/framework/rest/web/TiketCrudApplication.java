@@ -1,4 +1,4 @@
-package main.java.com.tiket.tix.hotel.integrator.framework.rest.web;
+package com.tiket.tix.hotel.integrator.framework.rest.web;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

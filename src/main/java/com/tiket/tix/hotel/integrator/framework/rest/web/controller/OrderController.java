@@ -1,7 +1,7 @@
-package main.java.com.tiket.tix.hotel.integrator.framework.rest.web.controller;
+package com.tiket.tix.hotel.integrator.framework.rest.web.controller;
 
-import main.java.com.tiket.tix.hotel.integrator.framework.rest.web.model.Order;
-import main.java.com.tiket.tix.hotel.integrator.framework.rest.web.service.OrderService;
+import com.tiket.tix.hotel.integrator.framework.rest.web.model.Order;
+import com.tiket.tix.hotel.integrator.framework.rest.web.service.OrderService;
 import org.springframework.web.bind.annotation.*;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;

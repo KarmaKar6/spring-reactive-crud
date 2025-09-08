@@ -1,4 +1,4 @@
-package main.java.com.tiket.tix.hotel.integrator.framework.rest.web.util;
+package com.tiket.tix.hotel.integrator.framework.rest.web.util;
 
 public final class ApiPaths {
     private ApiPaths() {}

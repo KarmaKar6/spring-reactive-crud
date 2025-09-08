@@ -1,7 +1,7 @@
-package main.java.com.tiket.tix.hotel.integrator.framework.rest.web.config;
+package com.tiket.tix.hotel.integrator.framework.rest.web.config;
 
-import main.java.com.tiket.tix.hotel.integrator.framework.rest.web.model.Order;
-import main.java.com.tiket.tix.hotel.integrator.framework.rest.web.dto.UserDto;
+import com.tiket.tix.hotel.integrator.framework.rest.web.dto.UserDto;
+import com.tiket.tix.hotel.integrator.framework.rest.web.model.Order;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.redis.connection.ReactiveRedisConnectionFactory;
